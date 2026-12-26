@@ -135,3 +135,6 @@ Official GearLink Africa account: unique orange shield badge (only an admin can 
 ## v66 - Admin password
 Run `sql/31-v66-admin-password.sql` once. It makes gearlinkafrica@gmail.com an admin. In the app: Me > Admin, create the password, then unlock with it (2 hours per sign-in). 5 wrong tries lock admin; the reset line is at the top of the SQL file.
 The official GearLink Africa account (badge official + admin) now opens on a simple Admin screen with a locked state: "Enter password" asks for the admin password before any tool opens; "Lock admin now" locks it again. Menu is Admin + Messages only. SQL 31 also gives that account the orange shield badge (run sql/30 first).
+
+## v67
+"Use GearLink as an app" card on Home and Me (phones, only when not already installed) with an Install button (uses Chrome's install prompt, or shows the steps). Manifest has id + display_override standalone. No SQL.
