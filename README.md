@@ -122,3 +122,9 @@ The card video is now encoded frame by frame (WebCodecs H.264, own MP4 writer), 
 
 ## v62 package notes
 Includes a new app icon (camera + chain link, orange glow, full-bleed so every phone shape looks right) and `config.js`. In `config.js` paste your Metered app name and key into `turnApp` and `turnKey` (copy them from your old config.js) before uploading, or voice calls fall back to direct connections only.
+
+## v63 - Badges
+Run `sql/28-v63-badge-emails-and-expiry.sql` once. Member badges: compact list, tap a name to show Blue tick / Silver / Gold / Remove / Details / Decline in a sideways-scrolling strip. Tabs: Asked, Have badges, Everyone. Giving a badge emails a congratulations with the member number. Requests older than 7 days from members with unfinished registration are cleared automatically and the member is emailed to ask again.
+
+## v64
+Desktop view. On a computer or large tablet (900px+ with a mouse, or 1000px+ tablets) the phone frame is gone: left side menu (Home, Creatives, Bookings, Messages, Profile + "List something"), pages up to about 1060px wide, gear in a 3-column grid, pop-ups centred, toast at bottom centre. Phones are unchanged. No SQL in this version.
