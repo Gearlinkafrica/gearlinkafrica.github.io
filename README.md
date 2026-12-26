@@ -141,3 +141,6 @@ The official GearLink Africa account (badge official + admin) now opens on a sim
 
 ## v68
 Official account: change own photo on the Admin screen, "Live now" list (members with the app open in the last 2 minutes, admin only), one clean shield badge (no scalloped ring, no double badge), official messages look different in Messages (orange card + OFFICIAL tag), its profile shows no listings, rating, phone or trust score. Needs sql/32-v68-live-and-cleanup.sql (also deletes the official account's old chats, notices and listings).
+
+## v69
+Motion: tapping the banner button ("Hire a creative", "Rent gear", "Buy and sell") shrinks the banner up into a slim bar and the list pops up from below, scrolled into view; the small arrow on the slim bar brings the banner back. Off when the phone asks for reduced motion. Chats with the official account have no call or report buttons, and the official/admin account's own chats and profile views have none either. No SQL.
