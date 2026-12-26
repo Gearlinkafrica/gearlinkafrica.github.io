@@ -128,3 +128,6 @@ Run `sql/28-v63-badge-emails-and-expiry.sql` once. Member badges: compact list, 
 
 ## v64
 Desktop view. On a computer or large tablet (900px+ with a mouse, or 1000px+ tablets) the phone frame is gone: left side menu (Home, Creatives, Bookings, Messages, Profile + "List something"), pages up to about 1060px wide, gear in a 3-column grid, pop-ups centred, toast at bottom centre. Phones are unchanged. No SQL in this version.
+
+## v65
+Official GearLink Africa account: unique orange shield badge (only an admin can give it, to their own account via Me > Admin: official messages). Only that account can send official messages (to one member by number) and notices (to everyone). Names like GearLink, Official, Admin are reserved for everyone else. Chats show a safety line ("GearLink staff never ask for money, PINs or codes") with a Report this person button; the report list has "Pretending to be GearLink staff". Needs sql/30-v65-official-account.sql.
