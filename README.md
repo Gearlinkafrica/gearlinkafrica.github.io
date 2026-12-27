@@ -151,6 +151,9 @@ Tap a notice (the bar at the top of Home/Me) to read the whole message in a shee
 ## v71
 Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
 
+## v75
+Safer deals (SQL 36): full month calendar on every gear listing; owners can block dates; stolen gear list for admins (blocks listing a stolen serial and pauses matching listings); return reminders (day before, due day, 1 and 3 days late) as notices, sent when members open the app and every morning if pg_cron is enabled.
+
 ## v74
 Restrict a member: choose a reason, a ready message appears, edit it, then it is sent by email and as an in-app message from GearLink Africa (SQL 35). Lifting a restriction has an editable message too.
 
