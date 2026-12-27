@@ -151,5 +151,8 @@ Tap a notice (the bar at the top of Home/Me) to read the whole message in a shee
 ## v71
 Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
 
+## v73
+Reports screen made simple. Each report is one tap-able row; the sheet shows reason, type, date, time, how long ago, who was reported, who reported, booking details and actions (view, email, restrict). Tapping a reported member lists every report about them. No SQL needed.
+
 ## v72
 Promotion tiers renamed with benefits: Spotlight (UGX 5,000, 7 days: shown before normal listings, orange Promoted tag) and Premium (UGX 20,000, 30 days: above Spotlight, gold Featured tag, Featured row at the top of Home/Creatives/For sale). Automatic payment: the member enters their MTN or Airtel number, Flutterwave sends a request to the phone, the app waits and the promotion starts by itself (the database checks the payment with Flutterwave, no webhook, no server function). If the Flutterwave key is not saved the app falls back to the manual flow from v71 (numbers + transaction ID + admin approve). Needs sql/33 then sql/34-v72-automatic-promotions.sql, and a Flutterwave secret key saved in staff_config as flw_secret.
