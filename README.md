@@ -147,3 +147,6 @@ Motion: tapping the banner button ("Hire a creative", "Rent gear", "Buy and sell
 
 ## v70
 Tap a notice (the bar at the top of Home/Me) to read the whole message in a sheet; official GearLink Africa notices show an OFFICIAL tag. "Got it" dismisses it, "Open" goes to its link when it has one. No SQL.
+
+## v71
+Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
