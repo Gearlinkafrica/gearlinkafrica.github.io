@@ -144,3 +144,6 @@ Official account: change own photo on the Admin screen, "Live now" list (members
 
 ## v69
 Motion: tapping the banner button ("Hire a creative", "Rent gear", "Buy and sell") shrinks the banner up into a slim bar and the list pops up from below, scrolled into view; the small arrow on the slim bar brings the banner back. Off when the phone asks for reduced motion. Chats with the official account have no call or report buttons, and the official/admin account's own chats and profile views have none either. No SQL.
+
+## v70
+Tap a notice (the bar at the top of Home/Me) to read the whole message in a sheet; official GearLink Africa notices show an OFFICIAL tag. "Got it" dismisses it, "Open" goes to its link when it has one. No SQL.
