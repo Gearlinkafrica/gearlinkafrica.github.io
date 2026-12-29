@@ -183,3 +183,6 @@ Promotion tiers renamed with benefits: Spotlight (UGX 5,000, 7 days: shown befor
 
 ## v81 addition: terms on first sign-in
 After a member signs in for the first time, a sheet shows the Terms of use, Safety and Payments text (from `POL`) with "I accept" / "No, sign me out". Acceptance is saved in the Supabase auth user metadata (`terms_at`, works on every device, no SQL) and in localStorage. It never shows again. Existing members will see it once.
+
+## v82
+Gear Rescue moved from the small pill by the + button to an animated card on Home, right of "Add update". It slides in once, the icon pulses and turns, and a short line explains what it does. No SQL.
