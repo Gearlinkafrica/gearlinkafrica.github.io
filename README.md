@@ -151,6 +151,12 @@ Tap a notice (the bar at the top of Home/Me) to read the whole message in a shee
 ## v71
 Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
 
+## v81
+Customer care has a Chat on WhatsApp button (number set in CARE.wa near the top of the script; opens WhatsApp with a message that includes the member's name and number). No SQL.
+
+## v80
+Gear Rescue is a small red button above the bottom bar, left of the + button (turns into a pulsing "Rescue on" while you have one open; a number shows when others need help). The big card on Home is gone; other members' open requests still show on Home. No SQL.
+
 ## v79
 The SOS feature is now called Gear Rescue (button, texts and alerts). Re-run the two functions in SQL 38 (sos_post and sos_claim) to change the alert wording.
 
@@ -174,3 +180,6 @@ Reports screen made simple. Each report is one tap-able row; the sheet shows rea
 
 ## v72
 Promotion tiers renamed with benefits: Spotlight (UGX 5,000, 7 days: shown before normal listings, orange Promoted tag) and Premium (UGX 20,000, 30 days: above Spotlight, gold Featured tag, Featured row at the top of Home/Creatives/For sale). Automatic payment: the member enters their MTN or Airtel number, Flutterwave sends a request to the phone, the app waits and the promotion starts by itself (the database checks the payment with Flutterwave, no webhook, no server function). If the Flutterwave key is not saved the app falls back to the manual flow from v71 (numbers + transaction ID + admin approve). Needs sql/33 then sql/34-v72-automatic-promotions.sql, and a Flutterwave secret key saved in staff_config as flw_secret.
+
+## v81 addition: terms on first sign-in
+After a member signs in for the first time, a sheet shows the Terms of use, Safety and Payments text (from `POL`) with "I accept" / "No, sign me out". Acceptance is saved in the Supabase auth user metadata (`terms_at`, works on every device, no SQL) and in localStorage. It never shows again. Existing members will see it once.
