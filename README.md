@@ -151,6 +151,9 @@ Tap a notice (the bar at the top of Home/Me) to read the whole message in a shee
 ## v71
 Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
 
+## v79
+The SOS feature is now called Gear Rescue (button, texts and alerts). Re-run the two functions in SQL 38 (sos_post and sos_claim) to change the alert wording.
+
 ## v78
 SOS (SQL 38): a verified member posts an urgent gear need. All verified members and members with active promotions get a notice, an official-account message and (if alerts are on) a phone alert. First "I have it" closes the SOS and opens a chat. Open SOS show on Home; 1 open SOS per member, 3 per day, 12 hour expiry.
 
