@@ -151,6 +151,9 @@ Tap a notice (the bar at the top of Home/Me) to read the whole message in a shee
 ## v71
 Promote a listing: owner taps Promote (on the item page or on a card in Me), picks 7 days UGX 5,000 or 30 days UGX 20,000, pays by MTN MoMo or Airtel Money to the numbers set in staff_config (momo_mtn, momo_airtel, momo_name), enters the transaction ID. Admin sees it under Promotions, checks the money arrived and approves (starts now) or rejects with a reason; the member gets a notice either way. Promoted listings show first with a Promoted tag until the time ends. Needs sql/33-v71-promotions.sql. Transaction IDs cannot be reused.
 
+## v77
+Full screen for all: Full screen button (Me page) on devices that support it, installed app opens fullscreen (reinstall to apply), wide layout now starts at 768px wide (tablets, small laptops), not only big desktops. Live now (admin) lists who is connected right now plus the saved 2-minute list, and shows errors instead of hiding them. No SQL.
+
 ## v76
 Better listings (SQL 37): kits (several items, one price, shown as a list), price hint while listing, portfolio links and a Free this weekend switch for creatives (with a filter chip), and a Share button that makes a picture card plus a link (?i=ID opens the listing).
 
