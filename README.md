@@ -198,3 +198,6 @@ Home: search sits above the banner, banner is shorter (200px), the protection no
 
 ## v86
 Home: "Picked for you" strip. Suggested = gear in the categories you saved or rented before; Trending = most viewed and saved in the last 14 days (SQL 43). Real listings only.
+
+## v87
+My listings redesigned: header with active count, List gear and Offer service buttons, listing cards with thumbnail, For sale/For rent, Active/Paused (tap to toggle), views, inquiries, listed days ago and Share. No SQL.
