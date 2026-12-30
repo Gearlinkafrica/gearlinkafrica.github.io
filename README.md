@@ -192,3 +192,6 @@ Formal email wrapper (SQL 40) and clearer templates (registration, outside deals
 
 ## v84
 Admin home: grouped menu with waiting counts, three mini stats, new Promotions and Stolen gear icons, Lock/Full screen side by side, muted Sign out, no duplicate chat icon, friendly Live now message. SQL 42 creates the saved activity list (user_seen).
+
+## v85
+Home: search sits above the banner, banner is shorter (200px), the protection notice is one line and no longer repeats the List your gear button.
