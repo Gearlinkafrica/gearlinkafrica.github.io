@@ -201,3 +201,6 @@ Home: "Picked for you" strip. Suggested = gear in the categories you saved or re
 
 ## v87
 My listings redesigned: header with active count, List gear and Offer service buttons, listing cards with thumbnail, For sale/For rent, Active/Paused (tap to toggle), views, inquiries, listed days ago and Share. No SQL.
+
+## v88
+Me page takes its colour from your badge: Blue tick blue, Silver silver, Gold gold, no badge orange. Card border, avatar ring, stats, current tier, quick action icons and trust ring.
