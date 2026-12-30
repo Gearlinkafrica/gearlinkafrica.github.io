@@ -195,3 +195,6 @@ Admin home: grouped menu with waiting counts, three mini stats, new Promotions a
 
 ## v85
 Home: search sits above the banner, banner is shorter (200px), the protection notice is one line and no longer repeats the List your gear button.
+
+## v86
+Home: "Picked for you" strip. Suggested = gear in the categories you saved or rented before; Trending = most viewed and saved in the last 14 days (SQL 43). Real listings only.
