@@ -204,3 +204,6 @@ My listings redesigned: header with active count, List gear and Offer service bu
 
 ## v88
 Me page takes its colour from your badge: Blue tick blue, Silver silver, Gold gold, no badge orange. Card border, avatar ring, stats, current tier, quick action icons and trust ring.
+
+## v89
+Me page redesigned (profile card with camera on photo, Edit profile and QR row, bigger Quick Actions tiles, current tier chip, merged Trust and vouching, one My Listings list with Promote, Help rows). The v88 badge colouring was removed: only Gold keeps its gold card as before.
