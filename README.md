@@ -207,3 +207,8 @@ Me page takes its colour from your badge: Blue tick blue, Silver silver, Gold go
 
 ## v89
 Me page redesigned (profile card with camera on photo, Edit profile and QR row, bigger Quick Actions tiles, current tier chip, merged Trust and vouching, one My Listings list with Promote, Help rows). The v88 badge colouring was removed: only Gold keeps its gold card as before.
+
+## v90
+GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/CF start of the National ID; the last 3 characters show only after the ID is approved, otherwise 000. Shown on Me (tap to copy) and in admin lists.
+
+(v90 update) The last 3 characters of the GearLink ID are now 3 letters made from a scrambled copy of the National ID, not the real ID characters.
