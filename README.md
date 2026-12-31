@@ -216,6 +216,12 @@ GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/
 ## v91
 Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
 
+## v96
+Removed the free-dates filter row from Home.
+
+## v95
+App icon, favicon, home-screen icon and email logo now use the flat logo (camera with chain). The old glossy logo is gone.
+
 ## v94
 Home: Free today / This weekend / Pick dates filter. Wanted board has a Jobs tab (SQL 47). Handover and return photos now have a checklist.
 
