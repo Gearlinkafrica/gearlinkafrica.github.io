@@ -212,3 +212,6 @@ Me page redesigned (profile card with camera on photo, Edit profile and QR row, 
 GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/CF start of the National ID; the last 3 characters show only after the ID is approved, otherwise 000. Shown on Me (tap to copy) and in admin lists.
 
 (v90 update) The last 3 characters of the GearLink ID are now 3 letters made from a scrambled copy of the National ID, not the real ID characters.
+
+## v91
+Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
