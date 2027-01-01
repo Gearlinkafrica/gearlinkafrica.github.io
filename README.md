@@ -216,6 +216,9 @@ GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/
 ## v91
 Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
 
+## v100
+Chat: badge shown once (beside the name). Chat scrolls to the true bottom after fonts load.
+
 ## v99
 Home: bell replaces the bookmark (notifications page, Saved items moved to Me > Quick Actions). New seal badge style (same tiers and rules). Wanted tabs are boxes.
 
