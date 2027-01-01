@@ -216,6 +216,9 @@ GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/
 ## v91
 Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
 
+## v105
+Notifications page redesigned: filters, icons, unread dots, times, Open buttons. SQL 48 updated (no dependency on a created_at column).
+
 ## v104
 Voice notes in chat (SQL 50). Tap the mic, record up to 60 seconds, tap send. Private storage, only the two people in the chat can play them.
 
