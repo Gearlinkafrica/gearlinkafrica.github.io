@@ -216,6 +216,9 @@ GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/
 ## v91
 Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
 
+## v103
+Admin: notice to everyone or chosen badge types (SQL 49). Follow button reads Unfollow when following.
+
 ## v102
 Followers and Following page (SQL 48), notice when someone follows, desktop Renting/Lending box fixed (class clash), For sale tag shown once.
 
