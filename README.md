@@ -216,6 +216,12 @@ GearLink ID such as GLA-UG-M1-Q84 (SQL 44, member_codes). M/F comes from the CM/
 ## v91
 Follow button on member cards and the rental resume (SQL 45). Home updates strip shows people you follow, members whose profile you opened recently (this phone) and owners of promoted listings, plus your own. Admin and official accounts skip ID registration (client and is_registered).
 
+## v107
+Fixed: Followers and Following page was blank (view was accidentally removed in v105).
+
+## v106
+Admin page: no descriptions, Sign out next to Lock admin, compact Live now that opens the list of who is online. Reports & Moderation page redesigned.
+
 ## v105
 Notifications page redesigned: filters, icons, unread dots, times, Open buttons. SQL 48 updated (no dependency on a created_at column).
 
