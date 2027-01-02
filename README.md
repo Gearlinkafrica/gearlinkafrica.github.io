@@ -263,3 +263,14 @@ Cancel and decline now ask "are you sure?" first. Friendly error screen instead 
 
 ## v92
 Home: Renting/Lending moved into the logo row as a small switch (desktop keeps the wide one), more space above Search, Updates heading with a "Swipe for more" hint and edge fade when the row is full, updates slide in once per session, Gear Rescue and Wanted board side by side.
+
+## v108
+- Status updates: pick up to 4 photos at once, 4 a day. Step 1 create (photos, caption, listing link), step 2 review and post. SQL 51 makes the server enforce 4 a day.
+- Listings: 1 to 10 photos, no fixed minimum of 4.
+
+## v109
+- Listings: 1 to 5 different photos. The same photo twice is blocked (visual fingerprint, also catches resized copies).
+- Silver and Gold: AI photo check (category match, not-gear warning, suggested title and description). SQL 52 + a Gemini key typed in the SQL editor.
+
+## v110
+- AI photo check is optional: members press "Check my photo with AI". Works for gear and for services (creative). SQL 52 updated.
